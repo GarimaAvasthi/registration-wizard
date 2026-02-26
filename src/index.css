@@ -1,0 +1,73 @@
+/* IMPORT FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+
+/*  GLOBAL RESET */
+
+*,
+*::before,
+*::after{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html,body,#root{
+height:100%;
+}
+
+
+/*  BASE BODY STYLE*/
+
+body{
+font-family:'Inter',system-ui,sans-serif;
+-webkit-font-smoothing:antialiased;
+-moz-osx-font-smoothing:grayscale;
+background:#eef2ff;
+color:#111827;
+}
+
+
+/* INPUT GLOBAL FIXES*/
+
+input,button,textarea,select{
+font-family:inherit;
+font-size:16px;
+}
+
+
+/* PLACEHOLDER VISIBILITY FIX*/
+
+input::placeholder{
+color:#9ca3af !important;
+opacity:1;
+font-size:16px;
+}
+
+input::-webkit-input-placeholder{
+color:#9ca3af !important;
+}
+
+input::-moz-placeholder{
+color:#9ca3af !important;
+}
+
+input:-ms-input-placeholder{
+color:#9ca3af !important;
+}
+
+
+/* REMOVE DEFAULT BUTTON STYLE*/
+
+button{
+border:none;
+outline:none;
+}
+
+
+/* SMOOTH TRANSITIONS GLOBAL*/
+
+input,button{
+transition:all .2s ease;
+}
